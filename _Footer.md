@@ -1,4 +1,4 @@
-**Contributions to the project are welcome. Please follow the standard contribution guidelines.**
+**Contributions to the Wiki are welcome. Please follow the standard contribution guidelines.**
 
 ## Author
 
