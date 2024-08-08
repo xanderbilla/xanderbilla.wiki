@@ -9,12 +9,13 @@ Feel free to explore the Wiki for valuable learning materials, and don't hesitat
 
 ## Table of Contents
 
-| Code          | Subject                                                       |  
-| ------------- |:-------------------------------------------------------------:|
-| INT 331       | [Fundamentals of DevOps](https://github.com/xanderbilla/xanderbilla/wiki/INT-331-%7C-Fundamentals-of-DevOps)                  |
-| INT 363       | [Cloud Microservices](https://github.com/xanderbilla/xanderbilla/wiki/INT-363-%7C-Cloud-Microservices)                     |
-| INT 364       | [Cloud Architecture and Implementation-II](https://github.com)|
-| CSE 322       | [Formal Language and Automation Theory](https://github.com/xanderbilla/xanderbilla/wiki/CSE-322-%7C-Formal-Language-and-Automation-Theory)   |
+| Code          | Subject                                                                                      |  Syllabus
+| ------------- |:--------------------------------------------------------------------------------------------:|:----------:
+| CSE 322       | [Formal Language and Automation Theory](https://github.com/xanderbilla/xanderbilla/wiki/CSE-322-%7C-Formal-Language-and-Automation-Theory)                                                             | [Click Here](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/SYLLABUS/%5BSYLLABUS%5D+CSE+322+-+FORMAL+LANGUAGE+ND+AUTOMATION+THEORY.pdf)
+| INT 331       | [Fundamentals of DevOps](https://github.com/xanderbilla/xanderbilla/wiki/INT-331-%7C-Fundamentals-of-DevOps)                                                                            | [Click Here](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/SYLLABUS/%5BSYLLABUS%5D+INT+331+-+FUNDAMENTAL+OF+DEVOPS.pdf)
+| INT 363       | [Cloud Microservices](https://github.com/xanderbilla/xanderbilla/wiki/INT-363-%7C-Cloud-Microservices)                                                                               | [Click Here](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/SYLLABUS/%5BSYLLABUS%5D+INT+363+-+CLOUD+MICROSERVICES.pdf)
+| INT 364       | [Cloud Architecture and Implementation-II](https://github.com)                               | [Click Here](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/SYLLABUS/%5BSYLLABUS%5D+INT+364+-+CLOUD+ARCHITECTURE+AND+IMPLEMENTATION+-+II.pdf)
+
 
 
 ## Appendix
