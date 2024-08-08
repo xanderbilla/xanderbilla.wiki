@@ -2,7 +2,7 @@
 
 **This is V Semester records Wiki of Term 2024-25 Batch 2023**
 
-## # Table of Contents
+## Table of Contents
 
 | Code          | Subject                                                       |  
 | ------------- |:-------------------------------------------------------------:|
