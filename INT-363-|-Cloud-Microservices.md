@@ -1,3 +1,11 @@
 # Overview
 
-This page of wiki contains all the required docs and variables that is required to complete this subject.
+This repo maintains the documentation on basics of containrization and orchestration tools such as Kubernetes and Docker. This repo have everything from initializing to deployment.  
+
+# Table of Content
+
+
+| Content                           | Link                                                        | 
+| :-------------------------------- |  :--------------------------------------------------------: | 
+| Lab 01 - Installing Docker and MicroK8 | [Click Here](https://github.com/xanderbilla/ExamPrep-AWS/blob/main/__Docs/K8s/pages/K8s_L01_Installing_Prequisite.md)|
+| Lab 02 - Setting MicroK8s using on AWS | [Click Here](https://github.com/xanderbilla/ExamPrep-AWS/blob/main/__Docs/K8s/pages/K8s_L02_Setting_MicroK8s_using_on_AWS.md)|
