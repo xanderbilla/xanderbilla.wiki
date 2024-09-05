@@ -15,6 +15,7 @@ Feel free to explore the Wiki for valuable learning materials, and don't hesitat
 | INT 331       | [Fundamentals of DevOps](https://github.com/xanderbilla/xanderbilla/wiki/INT-331-%7C-Fundamentals-of-DevOps)                                                                            | [Click Here](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/SYLLABUS/%5BSYLLABUS%5D+INT+331+-+FUNDAMENTAL+OF+DEVOPS.pdf)
 | INT 363       | [Cloud Microservices](https://github.com/xanderbilla/xanderbilla/wiki/INT-363-%7C-Cloud-Microservices)                                                                               | [Click Here](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/SYLLABUS/%5BSYLLABUS%5D+INT+363+-+CLOUD+MICROSERVICES.pdf)
 | INT 364       | [Cloud Architecture and Implementation-II](https://github.com/xanderbilla/xanderbilla/wiki/INT-364-%7C-Cloud-Architecture-and-Implementation%E2%80%90II)                               | [Click Here](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/SYLLABUS/%5BSYLLABUS%5D+INT+364+-+CLOUD+ARCHITECTURE+AND+IMPLEMENTATION+-+II.pdf)
+| [**References**](https://github.com/xanderbilla/xanderbilla/wiki/References)|
 
 
 
